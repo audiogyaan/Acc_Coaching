@@ -1,0 +1,500 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>ACC Coaching | Dudhi, Sonbhadra</title>
+  <link rel="stylesheet" href="style.css" />
+  <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;700;900&family=Exo+2:wght@300;400;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
+</head>
+<body>
+
+  <!-- Particle Canvas -->
+  <canvas id="particleCanvas"></canvas>
+
+  <!-- 3D Grid Background -->
+  <div class="grid-bg"></div>
+
+  <!-- Floating Orbs -->
+  <div class="orb orb1"></div>
+  <div class="orb orb2"></div>
+  <div class="orb orb3"></div>
+
+  <!-- ===== NAVBAR ===== -->
+  <nav class="navbar" id="navbar">
+    <div class="nav-logo">
+      <div class="logo-icon">A</div>
+      <span>ACC <span class="accent">Coaching</span></span>
+    </div>
+    <ul class="nav-links" id="navLinks">
+      <li><a href="#home">Home</a></li>
+      <li><a href="#about">About</a></li>
+      <li><a href="#subjects">Subjects</a></li>
+      <li><a href="#features">Features</a></li>
+      <li><a href="#schedule">Schedule</a></li>
+      <li><a href="#contact">Contact</a></li>
+    </ul>
+    <div class="hamburger" id="hamburger">
+      <span></span><span></span><span></span>
+    </div>
+  </nav>
+
+  <!-- ===== HERO SECTION ===== -->
+  <section class="hero" id="home">
+    <div class="hero-content">
+      <div class="hero-badge animate-fadeUp">⚡ Dudhi's #1 Coaching Center</div>
+      <h1 class="hero-title animate-fadeUp delay1">
+        Shape Your <span class="glitch" data-text="Future">Future</span><br/>
+        <span class="hero-subtitle-line">With Expert Guidance</span>
+      </h1>
+      <p class="hero-desc animate-fadeUp delay2">
+        ACC Coaching — where young minds of Classes 6 to 10 unlock their full potential in <strong>Mathematics</strong> & <strong>Science</strong> with modern, result-driven teaching methods.
+      </p>
+      <div class="hero-cta animate-fadeUp delay3">
+        <a href="#contact" class="btn-primary">
+          <span>Enroll Now</span>
+          <i class="fas fa-rocket"></i>
+        </a>
+        <a href="#about" class="btn-outline">
+          <span>Know More</span>
+          <i class="fas fa-arrow-right"></i>
+        </a>
+      </div>
+      <div class="hero-stats animate-fadeUp delay4">
+        <div class="stat-item">
+          <span class="stat-num" data-target="200">0</span><span>+</span>
+          <p>Students</p>
+        </div>
+        <div class="stat-divider"></div>
+        <div class="stat-item">
+          <span class="stat-num" data-target="5">0</span><span>+</span>
+          <p>Years Exp.</p>
+        </div>
+        <div class="stat-divider"></div>
+        <div class="stat-item">
+          <span class="stat-num" data-target="98">0</span><span>%</span>
+          <p>Pass Rate</p>
+        </div>
+      </div>
+    </div>
+    <div class="hero-3d-card animate-float">
+      <div class="card-inner">
+        <img src="tutlogo.png" class="teacher-img">
+        <div class="card-glow"></div>
+        <div class="card-icon-wrap">
+          <div class="card-icon"><i class="fas fa-graduation-cap"></i></div>
+        </div>
+        <div class="card-title">ACC Coaching</div>
+        <div class="card-sub">Dudhi, Sonbhadra</div>
+        <div class="card-tags">
+          <span>Class 6–10</span>
+          <span>Math</span>
+          <span>Science</span>
+        </div>
+        <div class="card-time">
+          <i class="fas fa-clock"></i> 3:00 PM – 5:00 PM
+        </div>
+        <div class="card-phone">
+          <i class="fas fa-phone"></i> 6388996838
+        </div>
+      </div>
+    </div>
+    <div class="scroll-indicator">
+      <div class="mouse"><div class="wheel"></div></div>
+      <p>Scroll Down</p>
+    </div>
+  </section>
+
+  <!-- ===== ABOUT SECTION ===== -->
+  <section class="about section" id="about">
+    <div class="section-header">
+      <div class="section-tag">About Us</div>
+      <h2>Who We <span class="accent">Are</span></h2>
+      <p>A passionate educator committed to academic excellence in Dudhi, Sonbhadra</p>
+    </div>
+    <div class="about-grid">
+      <div class="about-visual">
+        <div class="about-3d-box">
+          <div class="box-face front">
+            <i class="fas fa-chalkboard-teacher"></i>
+            <span>Expert Teacher</span>
+          </div>
+          <div class="box-face back">
+            <i class="fas fa-star"></i>
+            <span>Top Results</span>
+          </div>
+          <div class="box-face left">
+            <i class="fas fa-book-open"></i>
+            <span>Smart Study</span>
+          </div>
+          <div class="box-face right">
+            <i class="fas fa-trophy"></i>
+            <span>Excellence</span>
+          </div>
+          <div class="box-face top">
+            <i class="fas fa-lightbulb"></i>
+          </div>
+          <div class="box-face bottom"></div>
+        </div>
+        <div class="about-rings">
+          <div class="ring ring1"></div>
+          <div class="ring ring2"></div>
+          <div class="ring ring3"></div>
+        </div>
+      </div>
+      <div class="about-content">
+        <h3>ACC Coaching — <span class="accent">Dudhi Sonbhadra</span></h3>
+        <p>At ACC Coaching, we believe every student has extraordinary potential waiting to be unlocked. Our dedicated teaching approach combines conceptual clarity, regular practice, and personalized attention to ensure every child succeeds.</p>
+        <p>Located in the heart of Dudhi, Sonbhadra, we specialize in Mathematics and Science for students from Class 6 to Class 10 — the most crucial years of a student's academic journey.</p>
+        <div class="about-highlights">
+          <div class="highlight-card">
+            <i class="fas fa-check-circle"></i>
+            <span>Concept-based learning</span>
+          </div>
+          <div class="highlight-card">
+            <i class="fas fa-check-circle"></i>
+            <span>Regular tests & feedback</span>
+          </div>
+          <div class="highlight-card">
+            <i class="fas fa-check-circle"></i>
+            <span>Small batch size</span>
+          </div>
+          <div class="highlight-card">
+            <i class="fas fa-check-circle"></i>
+            <span>Affordable fees</span>
+          </div>
+          <div class="highlight-card">
+            <i class="fas fa-check-circle"></i>
+            <span>Doubt clearing sessions</span>
+          </div>
+          <div class="highlight-card">
+            <i class="fas fa-check-circle"></i>
+            <span>Study material provided</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== SUBJECTS SECTION ===== -->
+  <section class="subjects section" id="subjects">
+    <div class="section-header">
+      <div class="section-tag">Subjects</div>
+      <h2>What We <span class="accent">Teach</span></h2>
+      <p>Mastery in core subjects that build your child's bright future</p>
+    </div>
+    <div class="subjects-grid">
+      <div class="subject-card" data-tilt>
+        <div class="subject-glow math-glow"></div>
+         <img src="tut1.png" class="subject-image">
+        <div class="subject-icon">
+          <i class="fas fa-calculator"></i>
+        </div>
+        <h3>Mathematics</h3>
+        <p>From basic arithmetic to algebra, geometry, and trigonometry — we make Math simple, logical, and enjoyable for every student.</p>
+        <ul class="subject-topics">
+          <li><i class="fas fa-caret-right"></i> Number System & Algebra</li>
+          <li><i class="fas fa-caret-right"></i> Geometry & Mensuration</li>
+          <li><i class="fas fa-caret-right"></i> Statistics & Probability</li>
+          <li><i class="fas fa-caret-right"></i> Trigonometry (Class 9–10)</li>
+        </ul>
+        <div class="subject-badge">Class 6 – 10</div>
+      </div>
+      <div class="subject-card" data-tilt>
+        <div class="subject-glow science-glow"></div>
+        <img src="tut4.png" class="subject-image">
+        <div class="subject-icon">
+          <i class="fas fa-flask"></i>
+        </div>
+        <h3>Science</h3>
+        <p>Physics, Chemistry, and Biology — explained with real-world examples and experiments that make concepts stick forever.</p>
+        <ul class="subject-topics">
+          <li><i class="fas fa-caret-right"></i> Physics — Motion, Force, Energy</li>
+          <li><i class="fas fa-caret-right"></i> Chemistry — Elements & Reactions</li>
+          <li><i class="fas fa-caret-right"></i> Biology — Life Processes</li>
+          <li><i class="fas fa-caret-right"></i> Environmental Science</li>
+        </ul>
+        <div class="subject-badge">Class 6 – 10</div>
+      </div>
+    </div>
+    <div class="classes-strip">
+      <span>Classes Available:</span>
+      <div class="class-badges">
+        <div class="class-badge">6th</div>
+        <div class="class-badge">7th</div>
+        <div class="class-badge">8th</div>
+        <div class="class-badge">9th</div>
+        <div class="class-badge">10th</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== FEATURES SECTION ===== -->
+  <section class="features section" id="features">
+    <div class="section-header">
+      <div class="section-tag">Why Choose Us</div>
+      <h2>Our <span class="accent">Advantages</span></h2>
+      <p>What makes ACC Coaching the best choice for your child</p>
+    </div>
+    <div class="features-grid">
+      <div class="feature-card">
+        <div class="feature-icon"><i class="fas fa-user-graduate"></i></div>
+        <h4>Expert Teacher</h4>
+        <p>Years of experience in teaching Math & Science with proven results</p>
+      </div>
+      <div class="feature-card">
+        <div class="feature-icon"><i class="fas fa-users"></i></div>
+        <h4>Small Batches</h4>
+        <p>Limited students per batch for personal attention to every child</p>
+      </div>
+      <div class="feature-card">
+        <div class="feature-icon"><i class="fas fa-clipboard-list"></i></div>
+        <h4>Regular Tests</h4>
+        <p>Weekly tests and monthly exams to track progress consistently</p>
+      </div>
+      <div class="feature-card">
+        <div class="feature-icon"><i class="fas fa-comments"></i></div>
+        <h4>Doubt Sessions</h4>
+        <p>Dedicated doubt-clearing sessions so no question goes unanswered</p>
+      </div>
+      <div class="feature-card">
+        <div class="feature-icon"><i class="fas fa-book"></i></div>
+        <h4>Study Material</h4>
+        <p>Comprehensive notes and practice papers provided to all students</p>
+      </div>
+      <div class="feature-card">
+        <div class="feature-icon"><i class="fas fa-rupee-sign"></i></div>
+        <h4>Affordable Fees</h4>
+        <p>Quality education at pocket-friendly prices for every family</p>
+      </div>
+      <div class="feature-card">
+        <div class="feature-icon"><i class="fas fa-chart-line"></i></div>
+        <h4>Progress Reports</h4>
+        <p>Regular parent-teacher communication about student performance</p>
+      </div>
+      <div class="feature-card">
+        <div class="feature-icon"><i class="fas fa-map-marker-alt"></i></div>
+        <h4>Local & Convenient</h4>
+        <p>Centrally located in Dudhi — easy to reach for all nearby students</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== SCHEDULE SECTION ===== -->
+  <section class="schedule section" id="schedule">
+    <div class="section-header">
+      <div class="section-tag">Timing</div>
+      <h2>Class <span class="accent">Schedule</span></h2>
+      <p>Convenient evening batches designed around school hours</p>
+    </div>
+    <div class="schedule-container">
+      <div class="schedule-card main-schedule">
+        <div class="schedule-glow"></div>
+        <div class="schedule-header">
+          <i class="fas fa-clock"></i>
+          <h3>Evening Batch</h3>
+        </div>
+        <div class="schedule-time">
+          <span class="time-start">3:00 PM</span>
+          <div class="time-divider">
+            <div class="time-line"></div>
+            <i class="fas fa-sun"></i>
+            <div class="time-line"></div>
+          </div>
+          <span class="time-end">5:00 PM</span>
+        </div>
+        <div class="schedule-days">
+          <span>Mon</span><span>Tue</span><span>Wed</span><span>Thu</span><span>Fri</span><span>Sat</span>
+        </div>
+        <div class="schedule-note">
+          <i class="fas fa-info-circle"></i>
+          Sunday — Special Doubt Clearing Session
+        </div>
+      </div>
+      <div class="schedule-info-grid">
+        <div class="info-box">
+          <i class="fas fa-school"></i>
+          <h4>Classes</h4>
+          <p>6th to 10th Standard</p>
+        </div>
+        <div class="info-box">
+          <i class="fas fa-map-pin"></i>
+          <h4>Location</h4>
+          <p>Dudhi, Sonbhadra, UP</p>
+        </div>
+        <div class="info-box">
+          <i class="fas fa-calendar-alt"></i>
+          <h4>Duration</h4>
+          <p>2 Hours Daily</p>
+        </div>
+        <div class="info-box">
+          <i class="fas fa-phone-alt"></i>
+          <h4>Admission</h4>
+          <p>Call: 6388996838</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== TESTIMONIALS ===== -->
+  <section class="testimonials section">
+    <div class="section-header">
+      <div class="section-tag">Reviews</div>
+      <h2>What <span class="accent">Parents Say</span></h2>
+      <p>Trusted by hundreds of families across Dudhi and Sonbhadra</p>
+    </div>
+    <div class="testi-track-wrap">
+      <div class="testi-track" id="testiTrack">
+        <div class="testi-card">
+          <div class="testi-stars"><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i></div>
+          <p>"My son's marks in Math went from 45 to 88 in just one year. ACC Coaching is truly amazing. The teacher explains concepts so clearly!"</p>
+          <div class="testi-author"><div class="testi-avatar">R</div><div><strong>Ramesh Kumar</strong><span>Parent of Class 9 Student</span></div></div>
+        </div>
+        <div class="testi-card">
+          <div class="testi-stars"><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i></div>
+          <p>"My daughter was afraid of Science. After joining ACC Coaching, she now loves the subject and scored 92 in her board exams. Highly recommended!"</p>
+          <div class="testi-author"><div class="testi-avatar">S</div><div><strong>Sunita Devi</strong><span>Parent of Class 10 Student</span></div></div>
+        </div>
+        <div class="testi-card">
+          <div class="testi-stars"><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i></div>
+          <p>"Best coaching in Dudhi! Affordable fees, great teaching quality, and the teacher genuinely cares about every student's progress."</p>
+          <div class="testi-author"><div class="testi-avatar">M</div><div><strong>Mahesh Prasad</strong><span>Parent of Class 7 Student</span></div></div>
+        </div>
+        <div class="testi-card">
+          <div class="testi-stars"><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i></div>
+          <p>"The regular tests and doubt sessions have made a huge difference. My child now approaches every exam with full confidence!"</p>
+          <div class="testi-author"><div class="testi-avatar">P</div><div><strong>Priya Singh</strong><span>Parent of Class 8 Student</span></div></div>
+        </div>
+        <div class="testi-card">
+          <div class="testi-stars"><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i></div>
+          <p>"Very dedicated teacher. My son used to get 50 in Science now he scores above 85. Thank you ACC Coaching for transforming his future!"</p>
+          <div class="testi-author"><div class="testi-avatar">A</div><div><strong>Anil Gupta</strong><span>Parent of Class 10 Student</span></div></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== CONTACT SECTION ===== -->
+  <section class="contact section" id="contact">
+    <div class="section-header">
+      <div class="section-tag">Get In Touch</div>
+      <h2>Contact <span class="accent">Us</span></h2>
+      <p>Ready to secure your child's future? Reach out today!</p>
+    </div>
+    <div class="contact-grid">
+      <div class="contact-info">
+        <div class="contact-card">
+          <div class="contact-icon"><i class="fas fa-phone-alt"></i></div>
+          <div>
+            <h4>Call Us</h4>
+            <a href="tel:6388996838">6388996838</a>
+          </div>
+        </div>
+        <div class="contact-card">
+          <div class="contact-icon"><i class="fas fa-map-marker-alt"></i></div>
+          <div>
+            <h4>Location</h4>
+            <p>Dudhi, Sonbhadra, Uttar Pradesh</p>
+          </div>
+        </div>
+        <div class="contact-card">
+          <div class="contact-icon"><i class="fas fa-clock"></i></div>
+          <div>
+            <h4>Class Timing</h4>
+            <p>3:00 PM – 5:00 PM (Evening)</p>
+          </div>
+        </div>
+        <div class="contact-card">
+          <div class="contact-icon"><i class="fas fa-graduation-cap"></i></div>
+          <div>
+            <h4>Classes</h4>
+            <p>6th to 10th Standard</p>
+          </div>
+        </div>
+        <a href="tel:6388996838" class="call-now-btn">
+          <i class="fas fa-phone-alt"></i> Call Now & Enroll
+        </a>
+      </div>
+      <div class="contact-form-wrap">
+        <form class="contact-form" id="contactForm">
+          <h3>Send a Message</h3>
+          <div class="form-group">
+            <i class="fas fa-user"></i>
+            <input type="text" placeholder="Student's Name" required />
+          </div>
+          <div class="form-group">
+            <i class="fas fa-phone"></i>
+            <input type="tel" placeholder="Parent's Phone Number" required />
+          </div>
+          <div class="form-group">
+            <i class="fas fa-school"></i>
+            <select required>
+              <option value="" disabled selected>Select Class</option>
+              <option>Class 6</option>
+              <option>Class 7</option>
+              <option>Class 8</option>
+              <option>Class 9</option>
+              <option>Class 10</option>
+            </select>
+          </div>
+          <div class="form-group">
+            <i class="fas fa-book"></i>
+            <select required>
+              <option value="" disabled selected>Select Subject</option>
+              <option>Mathematics</option>
+              <option>Science</option>
+              <option>Both (Math + Science)</option>
+            </select>
+          </div>
+          <div class="form-group">
+            <i class="fas fa-comment"></i>
+            <textarea placeholder="Your Message (Optional)" rows="3"></textarea>
+          </div>
+          <button type="submit" class="submit-btn">
+            <span>Send Message</span>
+            <i class="fas fa-paper-plane"></i>
+          </button>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== FOOTER ===== -->
+  <footer class="footer">
+    <div class="footer-top">
+      <div class="footer-brand">
+        <div class="logo-icon">A</div>
+        <div>
+          <h3>ACC Coaching</h3>
+          <p>Dudhi, Sonbhadra</p>
+        </div>
+      </div>
+      <div class="footer-links">
+        <a href="#home">Home</a>
+        <a href="#about">About</a>
+        <a href="#subjects">Subjects</a>
+        <a href="#schedule">Schedule</a>
+        <a href="#contact">Contact</a>
+      </div>
+      <div class="footer-contact">
+        <a href="tel:6388996838"><i class="fas fa-phone"></i> 6388996838</a>
+        <p><i class="fas fa-map-marker-alt"></i> Dudhi, Sonbhadra, UP</p>
+        <p><i class="fas fa-clock"></i> 3:00 PM – 5:00 PM</p>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>© 2025 ACC Coaching, Dudhi Sonbhadra. All Rights Reserved.</p>
+      <p>Classes 6–10 | Math & Science | Evening Batch</p>
+    </div>
+  </footer>
+
+  <!-- Floating WhatsApp / Call Button -->
+  <a href="tel:6388996838" class="floating-btn" id="floatBtn">
+    <i class="fas fa-phone-alt"></i>
+    <span>Call Now</span>
+  </a>
+
+  <script src="script.js"></script>
+</body>
+</html>
